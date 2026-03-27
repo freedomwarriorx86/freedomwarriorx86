@@ -1,16 +1,71 @@
-## Hi there 👋
+<!-- freedomwarriorx86 -->
 
-<!--
-**freedomwarriorx86/freedomwarriorx86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+```
+███████╗██████╗ ███████╗███████╗██████╗  ██████╗ ███╗   ███╗
+██╔════╝██╔══██╗██╔════╝██╔════╝██╔══██╗██╔═══██╗████╗ ████║
+█████╗  ██████╔╝█████╗  █████╗  ██║  ██║██║   ██║██╔████╔██║
+██╔══╝  ██╔══██╗██╔══╝  ██╔══╝  ██║  ██║██║   ██║██║╚██╔╝██║
+██║     ██║  ██║███████╗███████╗██████╔╝╚██████╔╝██║ ╚═╝ ██║
+╚═╝     ╚═╝  ╚═╝╚══════╝╚══════╝╚═════╝  ╚═════╝ ╚═╝     ╚═╝
+██╗    ██╗ █████╗ ██████╗ ██████╗ ██╗ ██████╗ ██████╗     ██╗  ██╗ █████╗  ██████╗
+██║    ██║██╔══██╗██╔══██╗██╔══██╗██║██╔═══██╗██╔══██╗    ╚██╗██╔╝██╔══██╗██╔════╝
+██║ █╗ ██║███████║██████╔╝██████╔╝██║██║   ██║██████╔╝     ╚███╔╝ ╚█████╔╝███████╗
+██║███╗██║██╔══██║██╔══██╗██╔══██╗██║██║   ██║██╔══██╗     ██╔██╗ ██╔══██╗██╔═══██╗
+╚███╔███╔╝██║  ██║██║  ██║██║  ██║██║╚██████╔╝██║  ██║    ██╔╝ ██╗╚█████╔╝╚██████╔╝
+ ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝ ╚═════╝ ╚═╝  ╚═╝    ╚═╝  ╚═╝ ╚════╝  ╚═════╝
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**`freedomwarriorx86`**
+
+*builder. breaker. occasional rocketeer.*
+
+---
+
+</div>
+
+## `whoami`
+
+developer and open source contributor based in Turkey. I run two things.
+
+**ADK Industries** is my personal lab. AI assistants, voice interfaces, whatever I decide to build or destroy that week.
+
+**UCOMP (United Computers)** is my solo software and hardware brand. the idea is simple. your computer should work for you. not the other way around.
+
+I contribute to RHEL development and send feedback upstream to Red Hat. I hold Linux Foundation certifications. open source is not just a license to me, it is a position.
+
+when I am not at a terminal I am playing lead guitar in a heavy metal band. Megadeth and Black Sabbath are not influences. they are facts.
+
+---
+
+
+## `cat interests.txt`
+
+```yaml
+os: linux            
+music:
+  - heavy metal
+  - classic rock
+  - lead guitar, blues influenced
+  - Rust in Peace is a perfect album and I will not be debating this with anyone except maybe james hetfield
+security: cybersecurity   # i swear im not a skid
+hardware: rockets, orange pis, whatever available atp
+open_source: active contributor  # especially to REDHAT
+philosophy: "the terminal is not scary. you are just not used to being in control." 
+
+---
+
+## `ping me`
+
+if you are building something weird, open source, or both(tbh especially both). reach out.
+
+> *"In the silence of the machine, I find proof. I exist."*
+
+> *"Entropy writes the final patch."*
+
+<div align="center">
+
+*ADK Industries. UCOMP. freedomwarriorx86.*
+
+</div>
