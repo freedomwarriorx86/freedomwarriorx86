@@ -64,6 +64,8 @@ if you are building something weird, open source, or both(tbh especially both). 
 
 > *"Entropy writes the final patch."*
 
+##Yes these are my sayings, yes this was mostly written by me, no the form was not by me but the spacings and the formats were created by my BELOVED claude, no I won't use claude frequently on my projects NOR my tet especially my text. These are all my information made by me, the fact that it might resemble AI is only because Claude was the one to adjust the formats. If you think otherwise its lowkey your problem
+
 <div align="center">
 
 *ADK Industries. UCOMP. freedomwarriorx86.*
