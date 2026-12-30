@@ -41,9 +41,9 @@ A study planner that plays like an arcade game: exam pile-ups become boss fights
 <a href="https://freedomwarriorx86.github.io/crunchcast/">Live demo</a> · <a href="https://github.com/freedomwarriorx86/crunchcast">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/freedomwarriorx86/openatlas-linux"><img src="assets/openatlas-linux.jpg" alt="The OpenAtlas Linux Hyprland desktop"></a>
+<a href="https://github.com/freedomwarriorx86/openatlas-linux"><img src="assets/openatlas-linux.jpg" alt="OpenAtlas Linux with KDE Plasma"></a>
 <h3>OpenAtlas Linux</h3>
-A Fedora-based distribution in four desktop editions, with its own installer pages, packages and automated boot tests. In development.
+A Fedora-based distribution with KDE Plasma as its flagship desktop, plus its own installer pages, packages and automated boot tests. In development.
 <br><br>
 <b>Python, Shell, RPM, QEMU</b><br>
 <a href="https://freedomwarriorx86.github.io/openatlas-site/linux/">Project page</a> · <a href="https://github.com/freedomwarriorx86/openatlas-linux">Code</a>
