@@ -1,6 +1,6 @@
 # Hi, I'm Ali
 
-I'm a developer based in Turkey. I build web apps, automation tools and Linux systems, and I take them all the way to something you can open and use.
+I'm a developer based in Turkey. I build web apps, automation tools and Linux systems, and I take them all the way to something you can open and use. Free and open-source software is where I learned to do it, and it's still where I spend my own time.
 
 **Available for freelance work** in English and Turkish. [Tell me what you need](https://github.com/freedomwarriorx86/freedomwarriorx86/issues/new).
 
@@ -53,8 +53,27 @@ A Fedora-based distribution with KDE Plasma as its flagship desktop, plus its ow
 
 **Also:** [Toplum Simülasyonu](https://github.com/freedomwarriorx86/toplum-sim), a real-time multiplayer strategy game for web and Android (JavaScript, Supabase, Capacitor), and [Freshbox](https://github.com/freedomwarriorx86/freshbox), a Python tool that sets up a new computer with one command.
 
-**Merged upstream:** [melcloudhome](https://github.com/andrew-blake/melcloudhome/pull/85) (Home Assistant integration) and [Simple-Unit-Converter](https://github.com/pxlbunny/Simple-Unit-Converter/pull/1).
+## Open source is the point
 
-## Away from client work
+> "The terminal is not scary. You are just not used to being in control."
 
-Free software, rocketry, CAD and lead guitar. *Rust in Peace* is a perfect album.
+Free software isn't just a development preference for me. It's a philosophy about ownership, transparency and control. Your computer should work for you, not the other way around, and you should be free to open up the tools you depend on, understand them and change them.
+
+That's why I started **[OpenAtlas](https://freedomwarriorx86.github.io/openatlas-site/)**, a home for free, open-source tools. PlanetView and OpenAtlas Linux both live there, and both are open to contributors.
+
+**Come build with us.** You don't need permission to be interested in something.
+
+- [Join OpenAtlas](https://freedomwarriorx86.github.io/openatlas-site/join/)
+- Pick a starter task for [PlanetView](https://github.com/freedomwarriorx86/OpenAtlas-PlanetView/issues) or [OpenAtlas Linux](https://github.com/freedomwarriorx86/openatlas-linux/issues)
+
+I send fixes upstream too. Merged so far: [melcloudhome](https://github.com/andrew-blake/melcloudhome/pull/85), a Home Assistant integration, and [Simple-Unit-Converter](https://github.com/pxlbunny/Simple-Unit-Converter/pull/1).
+
+## Away from the keyboard
+
+Rocketry, CAD and lead guitar. *Rust in Peace* is a perfect album. I will not be debating this with anyone except maybe James Hetfield.
+
+<div align="center">
+
+*Built with curiosity. Maintained with stubbornness.*
+
+</div>
